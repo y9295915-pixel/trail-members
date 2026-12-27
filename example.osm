@@ -1,0 +1,13 @@
+<osm version="0.6" generator="Trail Members sample">
+  <node id="11" lat="0.01" lon="0.02"><tag k="name" v="地图 &amp; Map"/></node>
+  <node id="12" lat="0.02" lon="0.03"/>
+  <node id="13" lat="0.01001" lon="0.02"><tag k="name" v="Nearby"/></node>
+  <relation id="42">
+    <member type="node" ref="11" role="information"/>
+    <member type="node" ref="11" role="information"/>
+    <member type="way" ref="13" role=""/>
+    <member type="node" ref="12" role="start"/>
+    <tag k="type" v="route"/>
+    <tag k="route" v="hiking"/>
+  </relation>
+</osm>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Trail Members sample">
+  <metadata><name>Synthetic example</name></metadata>
+  <wpt lat="0" lon="0"><name>Original</name></wpt>
+  <wpt lat="0.01" lon="0.02"><name>地图 &amp; Map</name><desc>OSM relation 42 · information</desc><src>© OpenStreetMap contributors (ODbL)</src><link href="https://www.openstreetmap.org/node/11"/><type>information</type></wpt><wpt lat="0.02" lon="0.03"><name>start #12</name><desc>OSM relation 42 · start</desc><src>© OpenStreetMap contributors (ODbL)</src><link href="https://www.openstreetmap.org/node/12"/><type>start</type></wpt><rte><name>Example</name><rtept lat="0" lon="0"/></rte>
+  <trk><trkseg><trkpt lat="0.01" lon="0.02"><ele>23</ele></trkpt><trkpt lat="0.02" lon="0.03"/></trkseg></trk>
+  <extensions><demo xmlns="urn:example">keep</demo></extensions>
+</gpx>
